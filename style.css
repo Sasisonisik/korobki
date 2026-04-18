@@ -1,0 +1,37 @@
+body {
+  background-color: rgb(58, 58, 58);
+}
+
+.container {
+  width: 100%;
+  overflow-x: hidden;
+}
+div {
+  background-color: blue;
+  width: 800px;
+  height: 400px;
+  margin-top: 100px;
+  font-size: 40px;
+  color: wheat;
+  /* align-items: center; */
+  /* margin-left: auto;
+  margin-right: auto; */
+}
+
+div:not(:last-child) {
+  margin-bottom: 100px;
+}
+div:last-child {
+  margin-bottom: 100px;
+}
+
+.third {
+  transform: translateX(1500px);
+}
+.marron {
+  background-color: maroon;
+  color: rgb(150, 56, 238);
+  transition-duration: 1200ms;
+  font-size: 70px;
+  transform: none;
+}
